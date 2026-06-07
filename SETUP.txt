@@ -1,0 +1,39 @@
+# Diabetes ML — Setup
+# =====================
+
+# 1. Python environment (from project root)
+cd /path/to/Case_Study_AI_Project
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# 2. Data (already in data/)
+#   data/pima_diabetes_dataset.csv
+#   data/diabetes_prediction_dataset.csv
+
+# 3. Terminal 1 — Flask API
+source .venv/bin/activate
+cd backend
+python app.py
+# → http://127.0.0.1:5000/health
+
+# Or from project root:
+#   ./scripts/run_api.sh
+
+# 4. Terminal 2 — React UI
+cd frontend
+npm install
+npm run dev
+# → http://127.0.0.1:5173
+
+# Or from project root:
+#   ./scripts/run_ui.sh
+
+# 5. Standalone ML pipeline (optional)
+cd backend
+python diabetes_pipeline.py
+# → plots saved to output/images/
+
+# 6. Production UI build (optional)
+cd frontend
+npm run build && npm run preview
