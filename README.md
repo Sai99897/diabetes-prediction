@@ -41,7 +41,7 @@ Case_Study_AI_Project/
 ### 1. Clone
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Case_Study_AI_Project.git
+git clone https://github.com/Sai99897/diabetes-prediction.git
 cd Case_Study_AI_Project
 ```
 
